@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="GeradorDeSenha/GeradorDeSenha.csproj" Id="0faf1dbf-d8db-4f7b-a018-8627bbc2d154" />
+  <Project Path="ListaDeAlunos/ListaDeAlunos.csproj" Id="0375ddaf-a844-4e76-8dcd-ab95b0789b5c" />
+  <Project Path="SistemaDeEstoque/SistemaDeEstoque.csproj" />
+  <Project Path="TenteAdvinhar/TenteAdvinhar.csproj" Id="eb8f993e-3d20-4a3e-916f-2af34a2d3e6f" />
+  <Project Path="TreinamentoWhile_E_DoWhile/TreinamentoWhile_E_DoWhile.csproj" />
+</Solution>
